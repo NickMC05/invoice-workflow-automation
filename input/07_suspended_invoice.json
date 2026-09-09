@@ -1,0 +1,17 @@
+﻿{
+  "email_id": "EMAIL-2026-0007",
+  "subject": "Invoice Processing Request - INV-2026-0847",
+  "sender": "billing@hk-office.com",
+  "received_at": "2026-09-05T10:30:00+08:00",
+  "invoice": {
+    "invoice_number": "INV-2026-0847",
+    "vendor": "HK Office Solutions",
+    "purchase_order": "PO-78425",
+    "invoice_date": "2026-09-05",
+    "due_date": "2026-10-05",
+    "currency": "HKD",
+    "subtotal": 12000.00,
+    "tax": 600.00,
+    "total": 12600.00
+  }
+}

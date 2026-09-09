@@ -1,0 +1,17 @@
+﻿{
+  "email_id": "EMAIL-2026-0003",
+  "subject": "Invoice Processing Request - INV-2026-0844",
+  "sender": "vendor@acme-supplies.com",
+  "received_at": "2026-09-05T09:30:00+08:00",
+  "invoice": {
+    "invoice_number": "INV-2026-0844",
+    "vendor": "ACME Supplies Ltd.",
+    "purchase_order": "PO-78423",
+    "invoice_date": "2026-09-05",
+    "due_date": "2026-10-05",
+    "currency": "HKD",
+    "subtotal": 71428.57,
+    "tax": 3571.43,
+    "total": 75000.00
+  }
+}

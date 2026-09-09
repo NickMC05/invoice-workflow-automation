@@ -1,0 +1,17 @@
+﻿{
+  "email_id": "EMAIL-2026-0006",
+  "subject": "Urgent Payment Request",
+  "sender": "accounts@acme-supplies.com",
+  "received_at": "2026-09-05T10:15:00+08:00",
+  "invoice": {
+    "invoice_number": null,
+    "vendor": "ACME Supplies Ltd.",
+    "purchase_order": null,
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "HKD",
+    "subtotal": null,
+    "tax": null,
+    "total": 62000.00
+  }
+}

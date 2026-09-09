@@ -1,0 +1,17 @@
+﻿{
+  "email_id": "EMAIL-2026-0005",
+  "subject": "Invoice Processing Request - INV-2026-0845",
+  "sender": "billing@global-equipment.com",
+  "received_at": "2026-09-05T10:02:00+08:00",
+  "invoice": {
+    "invoice_number": "INV-2026-0845",
+    "vendor": "Global Equipment Ltd.",
+    "purchase_order": "PO-78424",
+    "invoice_date": "2026-09-05",
+    "due_date": "2026-10-05",
+    "currency": "HKD",
+    "subtotal": 20000.00,
+    "tax": 1000.00,
+    "total": 25000.00
+  }
+}
